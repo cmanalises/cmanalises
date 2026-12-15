@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cmanalises.com.br/sitemap.xml
